@@ -1,0 +1,32 @@
+/* Container */
+.menu-container {
+    padding: 40px;
+    text-align: center;
+    background: #f9f9f9;
+    min-height: 100vh;
+}
+
+/* Title */
+.menu-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Grid Layout */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+/* Loader */
+.loading-view-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
